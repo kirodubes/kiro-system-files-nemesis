@@ -4,6 +4,8 @@
 
 # kiro-system-files
 
+> **Testing twin** of [kiro-system-files](https://github.com/kirodubes/kiro-system-files): installs instead of it (`provides`/`conflicts`) to test changes before they reach the released package. Not for daily use.
+
 System-level files for the Kiro distro — kernel parameters, udev rules, systemd drop-ins, sudoers rules, modprobe blacklists, X11 keyboard maps, sysctl tunings, plus the **`kiro-*` toolchain** of diagnostic and maintenance commands. Owned by Kiro; collisions with personal install scripts (e.g. `arcolinux-nemesis`) are resolved in favour of this repo — see [HQ/ECOSYSTEM.md → cascade rules](../../Insync/Kiro/Kiro-HQ/ECOSYSTEM.md).
 
 ## What's in this repo

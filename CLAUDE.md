@@ -1,5 +1,17 @@
 # CLAUDE.md
 
+**This is kiro-system-files-nemesis, the testing twin of `~/KIRO/kiro-system-files`** (cloned with full history from
+production `af707d6`, 2026-12-05). Package `kiro-system-files-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-system-files-nemesis`,
+flow `flow-kiro-system-files-nemesis`, nemesis_repo) provides/conflicts `kiro-system-files`: an opt-in swap, never on an
+ISO list. kiro-system-files is on every Kiro and KiroTux ISO, so changes to it are tested here first (Erik, 2026-12-05:
+"lets start using a double package for kiro-system-files-nemesis"). **Hold:** nothing goes to production until Erik
+promotes, after testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-system-files`). **Differs from production:** nothing yet (twin created at production `af707d6`).
+The license lands in `/usr/share/kiro/licenses/kiro-system-files-nemesis/` (the recipe uses `${pkgname}`); no pacman hook
+targets the package by name, so the hooks behave the same in the twin.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## What this repo is

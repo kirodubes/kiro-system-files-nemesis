@@ -3,6 +3,8 @@
 ## 2026.12.05
 
 ### What Changed
+- **Testing twin `kiro-system-files-nemesis` created** from production `af707d6` (Erik). Changes to kiro-system-files
+  (on every Kiro and KiroTux ISO) are tested here first; the package provides/conflicts `kiro-system-files`.
 - **Removed the pamac icon stopgap (`kiro-appstream-jxl2png` + its pacman hook).** pamac 12.0.0 draws the JPEG XL
   appstream icons itself (upstream fix for manjaro/pamac#595), so the icons no longer need converting to PNG.
   Tested on riker with real JXL icons and the hook parked: pamac 11.7.5 showed blank icons, 12.0.0 showed them all.
@@ -26,6 +28,7 @@
 - `README.md`, `po/*.po`, `po/kiro-system-files.pot`, `usr/share/locale/*/LC_MESSAGES/kiro-system-files.mo`
 - `CHANGELOG.md`
 - `etc/alacritty/alacritty.toml` (new)
+- `CLAUDE.md`, `README.md` (twin header and note)
 
 ## 2026.12.03
 
