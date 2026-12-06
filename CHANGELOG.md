@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026.12.06
+
+### What Changed
+- **picom's XDG autostart entry is hidden.** picom-git's `/etc/xdg/autostart/picom.desktop` started picom with no config in XFCE, Cinnamon, MATE and leftwm; it stopped at once with "Backend not specified" (FATAL) at every login. Every Kiro session starts its own compositor, so the entry is now `Hidden=true` (desktop test, picard, 2026-12-06).
+
+### Technical Details
+- New pacman hook `kiro-picom-autostart-hidden.hook` (picom, picom-git, kiro-system-files(-nemesis); PostTransaction) appends `Hidden=true` once; the file belongs to picom-git, so a hook, not a shipped file. Safe to run twice.
+
+### Files Modified
+- `etc/pacman.d/hooks/kiro-picom-autostart-hidden.hook`
+
 ## 2026.12.05
 
 ### What Changed
