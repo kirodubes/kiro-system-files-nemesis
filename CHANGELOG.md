@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## 2026.12.07
+
+### What Changed
+- **Every desktop reads "Kiro ..." in the login screen.** The TWMs and XFCE already showed "Kiro Xfce", "Kiro Dwl" and
+  so on; MATE, Cinnamon, Cinnamon (Wayland), GNOME, Budgie, Plasma and Plasma Bigscreen kept upstream's names. They
+  now read Kiro Mate, Kiro Cinnamon, Kiro Cinnamon Wayland, Kiro Gnome, Kiro Budgie, Kiro Plasma and Kiro Plasma
+  Bigscreen, in every language (Erik, 2026-12-07).
+
+### Technical Details
+- New pacman hook `kiro-session-names.hook`: Path triggers on the 7 upstream session files plus a Package trigger on
+  kiro-system-files(-nemesis); one inline `sh` rewrites `Name=` and every `Name[xx]=` (no script file, as the picom
+  hook). Only the name changes: the session id (`mate`, `gnome`, `plasma`, ...) stays, so `DESKTOP_SESSION`,
+  archlinux-logout, SDDM's remembered session and autologin lines are untouched. Safe to run twice.
+- Tested on picard: hook in place, mate-session-manager and plasma-workspace reinstalled; all 7 files read
+  "Kiro ...", no untranslated name left (MATE: 120 name lines), `Exec=mate-session` unchanged.
+
+### Files Modified
+- `etc/pacman.d/hooks/kiro-session-names.hook`
+
 ## 2026.12.06
 
 ### What Changed

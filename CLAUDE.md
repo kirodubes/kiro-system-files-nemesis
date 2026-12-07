@@ -8,7 +8,7 @@ ISO list. kiro-system-files is on every Kiro and KiroTux ISO, so changes to it a
 promotes, after testing.
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
-`production` = `~/KIRO/kiro-system-files`). **Differs from production:** nothing yet (twin created at production `af707d6`).
+`production` = `~/KIRO/kiro-system-files`). **Differs from production:** `etc/pacman.d/hooks/kiro-session-names.hook` (2026-12-07: "Kiro ..." names for MATE, Cinnamon, GNOME, Budgie, Plasma in the login screen).
 The license lands in `/usr/share/kiro/licenses/kiro-system-files-nemesis/` (the recipe uses `${pkgname}`); no pacman hook
 targets the package by name, so the hooks behave the same in the twin.
 
