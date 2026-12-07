@@ -9,8 +9,8 @@ promotes, after testing.
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
 `production` = `~/KIRO/kiro-system-files`). **Differs from production:** `etc/pacman.d/hooks/kiro-session-names.hook` (2026-12-07: "Kiro ..." names for MATE, Cinnamon, GNOME, Budgie, Plasma in the login screen).
-The license lands in `/usr/share/kiro/licenses/kiro-system-files-nemesis/` (the recipe uses `${pkgname}`); no pacman hook
-targets the package by name, so the hooks behave the same in the twin.
+The license lands in `/usr/share/kiro/licenses/kiro-system-files-nemesis/` (the recipe uses `${pkgname}`); the hooks that name the package
+list both names, so they behave the same in the twin.
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
