@@ -8,7 +8,7 @@ ISO list. kiro-system-files is on every Kiro and KiroTux ISO, so changes to it a
 promotes, after testing.
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
-`production` = `~/KIRO/kiro-system-files`). **Differs from production:** `etc/pacman.d/hooks/kiro-session-names.hook` (2026-12-07: "Kiro ..." names for MATE, Cinnamon, GNOME, Budgie, Plasma in the login screen).
+`production` = `~/KIRO/kiro-system-files`). **Differs from production:** nothing but the twin header, README note and this file (session-names hook, picom hook and the kiro-seed-config fix promoted 2026-12-07, production 1469810).
 The license lands in `/usr/share/kiro/licenses/kiro-system-files-nemesis/` (the recipe uses `${pkgname}`); the hooks that name the package
 list both names, so they behave the same in the twin.
 

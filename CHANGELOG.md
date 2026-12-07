@@ -22,6 +22,9 @@
   are skipped) before the existing "nothing there yet" check, so the copy goes ahead. Works for every TWM, not
   only i3. Tested with a temp skel: empty folder seeded, folder with files and a link left alone.
 
+- **Promoted to production** kiro-system-files 1469810 (Erik): both hooks and the seed fix. Twin and production
+  ship the same files again.
+
 ### Files Modified
 - `etc/pacman.d/hooks/kiro-session-names.hook`
 - `usr/local/bin/kiro-seed-config`
