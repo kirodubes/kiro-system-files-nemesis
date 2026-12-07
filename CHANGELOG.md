@@ -7,6 +7,9 @@
   so on; MATE, Cinnamon, Cinnamon (Wayland), GNOME, Budgie, Plasma and Plasma Bigscreen kept upstream's names. They
   now read Kiro Mate, Kiro Cinnamon, Kiro Cinnamon Wayland, Kiro Gnome, Kiro Budgie, Kiro Plasma and Kiro Plasma
   Bigscreen, in every language (Erik, 2026-12-07).
+- **A user who started plain i3 once now gets Kiro's i3 config.** Upstream i3's config wizard leaves an empty
+  `~/.config/i3` at first start, and `kiro-seed-config` took that empty folder for the user's own config, so the Kiro
+  i3 session stayed on upstream's bar and keys for that user (picard desktop test, 2026-12-07).
 
 ### Technical Details
 - New pacman hook `kiro-session-names.hook`: Path triggers on the 7 upstream session files plus a Package trigger on
@@ -15,9 +18,13 @@
   archlinux-logout, SDDM's remembered session and autologin lines are untouched. Safe to run twice.
 - Tested on picard: hook in place, mate-session-manager and plasma-workspace reinstalled; all 7 files read
   "Kiro ...", no untranslated name left (MATE: 120 name lines), `Exec=mate-session` unchanged.
+- `kiro-seed-config`: an empty folder at the destination is removed with `rmdir` (only succeeds when empty; links
+  are skipped) before the existing "nothing there yet" check, so the copy goes ahead. Works for every TWM, not
+  only i3. Tested with a temp skel: empty folder seeded, folder with files and a link left alone.
 
 ### Files Modified
 - `etc/pacman.d/hooks/kiro-session-names.hook`
+- `usr/local/bin/kiro-seed-config`
 
 ## 2026.12.06
 
