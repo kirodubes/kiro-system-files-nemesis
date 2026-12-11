@@ -11,6 +11,9 @@
   ananicy-cpp missing (2 FAIL), firewalld missing (2 WARN) and the tuned profile missing (1 WARN), so a correct install
   read as broken (kirotux-awesome QEMU install, 2026-12-11: 133/3/2). Those packages now show as INFO "removed in the
   installer (Included extras), not checked". The same install now audits 133/0/0.
+- **Bluetooth too.** KiroTux XFCE can now remove Bluetooth in the installer (Blueberry, BlueZ, bluetoothctl). kiro-audit
+  then failed "Bluetooth AutoEnable not set" and warned "bluetooth not enabled" (kirotux-xfce QEMU install,
+  2026-12-11: 131/1/1). With bluez in the record both show as INFO; the same install now audits 131/0/0.
 
 ### Technical Details
 - `check_bootloader()`: a Limine branch after systemd-boot and before GRUB (the KiroTux installer removes GRUB when
@@ -21,6 +24,9 @@
 - Applies to `check_services` (ananicy-cpp, firewalld) and `check_tuned_profile` (tuned). Without the file (every
   Kiro install, older KiroTux installs) nothing changes.
 - Tested on the kirotux-awesome VM with the file absent (133/3/2, unchanged) and present (133/0/0, text and `--json`).
+- Bluetooth: `check_kiro_final_config` (AutoEnable in `/etc/bluetooth/main.conf`, a bluez file) and the `bluetooth` entry of
+  the `check_services` loop skip when `extra_removed bluez`. Tested on the kirotux-xfce VM with the record present
+  (131/0/0) and moved away (FAIL + WARN as before).
 
 ### Files Modified
 - `usr/local/bin/kiro-audit` (Limine)
