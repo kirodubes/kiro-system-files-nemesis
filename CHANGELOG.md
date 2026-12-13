@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026.12.13
+
+### What Changed
+- CLAUDE.md: removed the "Hold" line (nothing to production until Erik promotes). The promotion rule was relaxed on
+  2026-12-04: twins go to production one by one once tested.
+
+### Technical Details
+- Notes only; nothing in the package changes, so no build.
+
+### Files Modified
+- CLAUDE.md
+
 ## 2026.12.11
 
 ### What Changed

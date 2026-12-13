@@ -4,8 +4,7 @@
 production `af707d6`, 2026-12-05). Package `kiro-system-files-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-system-files-nemesis`,
 flow `flow-kiro-system-files-nemesis`, nemesis_repo) provides/conflicts `kiro-system-files`: an opt-in swap, never on an
 ISO list. kiro-system-files is on every Kiro and KiroTux ISO, so changes to it are tested here first (Erik, 2026-12-05:
-"lets start using a double package for kiro-system-files-nemesis"). **Hold:** nothing goes to production until Erik
-promotes, after testing.
+"lets start using a double package for kiro-system-files-nemesis").
 
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
 `production` = `~/KIRO/kiro-system-files`). **Differs from production:** nothing but the twin header, README note and this file (session-names hook, picom hook and the kiro-seed-config fix promoted 2026-12-07, production 1469810).
