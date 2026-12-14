@@ -1,5 +1,30 @@
 # CHANGELOG
 
+## 2026.12.14
+
+### What Changed
+- **Old installs lose the password left in the saved installer settings (security, Erik: "Y to parts 1 and 2").**
+  Calamares saves its settings in `/var/log/Calamares-install.json`, readable by every user, with the user's password
+  only "obscured" (reversible in one line); with "same password for the administrator" it is root's password too.
+  The Kiro installer has blanked it since 2026-11-09 (`kiro_strip_secrets`), but installs from before that, and every
+  KiroTux install until today, still carry it. A new pacman hook blanks those values after every kiro-system-files
+  install or upgrade, so existing systems are cleaned at their next update.
+
+### Technical Details
+- `usr/local/bin/kiro-strip-install-secrets` (Python, silent, always exit 0: documented exception in CLAUDE.md):
+  the same recursive rule as `kiro_strip_secrets` (every non-empty `*password*`/`*passphrase*` string, keys kept),
+  written through a temp file + `os.replace`, mode kept; a missing or unreadable file is left alone. Tested on a
+  sample record (user, root and LUKS values blanked, hostname/fs kept), a missing file and a non-JSON file.
+- `etc/pacman.d/hooks/kiro-strip-install-secrets.hook`: Package trigger on kiro-system-files and the -nemesis twin.
+- `tests/check.sh`: `scripts()` lists shell scripts only; `py_scripts()` gets an `ast` parse (py_compile left a
+  `__pycache__` in usr/local/bin, which the package would ship).
+- Found by the riker test agent on a KiroTux XFCE install (2026-12-14); KiroTux's installer config now strips at
+  install time too.
+
+### Files Modified
+- `usr/local/bin/kiro-strip-install-secrets` (new), `etc/pacman.d/hooks/kiro-strip-install-secrets.hook` (new)
+- `tests/check.sh`, `CLAUDE.md`
+
 ## 2026.12.13
 
 ### What Changed
@@ -23,9 +48,9 @@
   ananicy-cpp missing (2 FAIL), firewalld missing (2 WARN) and the tuned profile missing (1 WARN), so a correct install
   read as broken (kirotux-awesome QEMU install, 2026-12-11: 133/3/2). Those packages now show as INFO "removed in the
   installer (Included extras), not checked". The same install now audits 133/0/0.
-- **Bluetooth too.** KiroTux XFCE can now remove Bluetooth in the installer (Blueberry, BlueZ, bluetoothctl). kiro-audit
-  then failed "Bluetooth AutoEnable not set" and warned "bluetooth not enabled" (kirotux-xfce QEMU install,
-  2026-12-11: 131/1/1). With bluez in the record both show as INFO; the same install now audits 131/0/0.
+- **Bluetooth too** (promoted from kiro-system-files-nemesis ccd3749). KiroTux XFCE can now remove Bluetooth in the
+  installer (Blueberry, BlueZ, bluetoothctl). kiro-audit then failed "Bluetooth AutoEnable not set" and warned
+  "bluetooth not enabled" (kirotux-xfce QEMU install: 131/1/1). With bluez in the record both show as INFO: 131/0/0.
 
 ### Technical Details
 - `check_bootloader()`: a Limine branch after systemd-boot and before GRUB (the KiroTux installer removes GRUB when
@@ -36,9 +61,9 @@
 - Applies to `check_services` (ananicy-cpp, firewalld) and `check_tuned_profile` (tuned). Without the file (every
   Kiro install, older KiroTux installs) nothing changes.
 - Tested on the kirotux-awesome VM with the file absent (133/3/2, unchanged) and present (133/0/0, text and `--json`).
-- Bluetooth: `check_kiro_final_config` (AutoEnable in `/etc/bluetooth/main.conf`, a bluez file) and the `bluetooth` entry of
-  the `check_services` loop skip when `extra_removed bluez`. Tested on the kirotux-xfce VM with the record present
-  (131/0/0) and moved away (FAIL + WARN as before).
+- Bluetooth: `check_kiro_final_config` (AutoEnable in `/etc/bluetooth/main.conf`, a bluez file) and the `bluetooth` entry
+  of the `check_services` loop skip when `extra_removed bluez`. Tested on the twin, kirotux-xfce VM: record present
+  131/0/0, record moved away FAIL + WARN as before.
 
 ### Files Modified
 - `usr/local/bin/kiro-audit` (Limine)
