@@ -142,7 +142,7 @@ msgstr "$name root yetkisi gerektiriyor — parolanız isteniyor..."
 msgid "$name needs root — re-running with sudo..."
 msgstr "$name root yetkisi gerektiriyor — sudo ile yeniden çalıştırılıyor..."
 
-#: usr/local/bin/kiro-audit:350 usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:350 usr/local/bin/kiro-audit:1718
 #: usr/local/bin/kiro-diag:227
 msgid "Kernel"
 msgstr "Çekirdek"
@@ -253,55 +253,59 @@ msgid "Tumbler / thumbnailing"
 msgstr "Tumbler / küçük resimler"
 
 #: usr/local/bin/kiro-audit:1335
+msgid "Fonts"
+msgstr "Yazı tipleri"
+
+#: usr/local/bin/kiro-audit:1361
 msgid "Failed systemd units"
 msgstr "Başarısız systemd birimleri"
 
-#: usr/local/bin/kiro-audit:1353
+#: usr/local/bin/kiro-audit:1379
 msgid "Boot time and updates (info)"
 msgstr "Açılış süresi ve güncellemeler (bilgi)"
 
-#: usr/local/bin/kiro-audit:1369 usr/local/bin/kiro-diag:252
+#: usr/local/bin/kiro-audit:1395 usr/local/bin/kiro-diag:252
 msgid "Bootloader"
 msgstr "Önyükleyici"
 
-#: usr/local/bin/kiro-audit:1405
+#: usr/local/bin/kiro-audit:1431
 msgid "Btrfs snapshots"
 msgstr "Btrfs anlık görüntüleri"
 
-#: usr/local/bin/kiro-audit:1485
+#: usr/local/bin/kiro-audit:1511
 msgid "Disk format & encryption"
 msgstr "Disk biçimi ve şifreleme"
 
-#: usr/local/bin/kiro-audit:1588
+#: usr/local/bin/kiro-audit:1614
 msgid "Kiro Plasma theme/config"
 msgstr "Kiro Plasma teması/yapılandırması"
 
-#: usr/local/bin/kiro-audit:1688
+#: usr/local/bin/kiro-audit:1714
 msgid "Kiro ISO — Installed System Audit"
 msgstr "Kiro ISO — Kurulu Sistem Denetimi"
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Date"
 msgstr "Tarih"
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Host"
 msgstr "Ana makine"
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Virt"
 msgstr "Sanallaştırma"
 
-#: usr/local/bin/kiro-audit:1707
+#: usr/local/bin/kiro-audit:1733
 #, sh-format
 msgid "$vm_type (virtual machine)"
 msgstr "$vm_type (sanal makine)"
 
-#: usr/local/bin/kiro-audit:1745
+#: usr/local/bin/kiro-audit:1772
 msgid "Audit Summary"
 msgstr "Denetim Özeti"
 
-#: usr/local/bin/kiro-audit:1756
+#: usr/local/bin/kiro-audit:1783
 #, sh-format
 msgid ""
 "Audit found $FAIL failure(s); $FIXED fix(es) applied — re-run to confirm"
@@ -309,22 +313,22 @@ msgstr ""
 "Denetim hata buldu: $FAIL; uygulanan düzeltme: $FIXED — doğrulamak için "
 "yeniden çalıştırın"
 
-#: usr/local/bin/kiro-audit:1758
+#: usr/local/bin/kiro-audit:1785
 #, sh-format
 msgid "Audit completed with $FAIL failure(s)"
 msgstr "Denetim tamamlandı, hata sayısı: $FAIL"
 
-#: usr/local/bin/kiro-audit:1762
+#: usr/local/bin/kiro-audit:1789
 #, sh-format
 msgid "Audit completed with $WARN warning(s)"
 msgstr "Denetim tamamlandı, uyarı sayısı: $WARN"
 
-#: usr/local/bin/kiro-audit:1766
+#: usr/local/bin/kiro-audit:1793
 #, sh-format
 msgid "$name — all checks passed"
 msgstr "$name — tüm denetimler başarılı"
 
-#: usr/local/bin/kiro-audit:1772
+#: usr/local/bin/kiro-audit:1799
 #, sh-format
 msgid ""
 "You are running on a virtual machine ($vm_type).\n"

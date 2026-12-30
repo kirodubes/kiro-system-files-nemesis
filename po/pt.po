@@ -142,7 +142,7 @@ msgstr ""
 msgid "$name needs root — re-running with sudo..."
 msgstr ""
 
-#: usr/local/bin/kiro-audit:350 usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:350 usr/local/bin/kiro-audit:1718
 #: usr/local/bin/kiro-diag:227
 msgid "Kernel"
 msgstr ""
@@ -253,76 +253,80 @@ msgid "Tumbler / thumbnailing"
 msgstr ""
 
 #: usr/local/bin/kiro-audit:1335
+msgid "Fonts"
+msgstr "Tipos de letra"
+
+#: usr/local/bin/kiro-audit:1361
 msgid "Failed systemd units"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1353
+#: usr/local/bin/kiro-audit:1379
 msgid "Boot time and updates (info)"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1369 usr/local/bin/kiro-diag:252
+#: usr/local/bin/kiro-audit:1395 usr/local/bin/kiro-diag:252
 msgid "Bootloader"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1405
+#: usr/local/bin/kiro-audit:1431
 msgid "Btrfs snapshots"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1485
+#: usr/local/bin/kiro-audit:1511
 msgid "Disk format & encryption"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1588
+#: usr/local/bin/kiro-audit:1614
 msgid "Kiro Plasma theme/config"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1688
+#: usr/local/bin/kiro-audit:1714
 msgid "Kiro ISO — Installed System Audit"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Date"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Host"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1692
+#: usr/local/bin/kiro-audit:1718
 msgid "Virt"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1707
+#: usr/local/bin/kiro-audit:1733
 #, sh-format
 msgid "$vm_type (virtual machine)"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1745
+#: usr/local/bin/kiro-audit:1772
 msgid "Audit Summary"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1756
+#: usr/local/bin/kiro-audit:1783
 #, sh-format
 msgid ""
 "Audit found $FAIL failure(s); $FIXED fix(es) applied — re-run to confirm"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1758
+#: usr/local/bin/kiro-audit:1785
 #, sh-format
 msgid "Audit completed with $FAIL failure(s)"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1762
+#: usr/local/bin/kiro-audit:1789
 #, sh-format
 msgid "Audit completed with $WARN warning(s)"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1766
+#: usr/local/bin/kiro-audit:1793
 #, sh-format
 msgid "$name — all checks passed"
 msgstr ""
 
-#: usr/local/bin/kiro-audit:1772
+#: usr/local/bin/kiro-audit:1799
 #, sh-format
 msgid ""
 "You are running on a virtual machine ($vm_type).\n"
