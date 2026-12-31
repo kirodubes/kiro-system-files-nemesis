@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kiro-system-files\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 10:19+0100\n"
+"POT-Creation-Date: 2026-12-31 05:20+0100\n"
 "PO-Revision-Date: 2026-11-03 00:00+0100\n"
 "Last-Translator: Kiro\n"
 "Language-Team: Kiro\n"
@@ -22,8 +22,8 @@ msgid "System Integrity Checker"
 msgstr "Comprobador de integridad del sistema"
 
 #: po/desktop/kiro-audit.desktop.in:6
-msgid "Check and repair Kiro system integrity"
-msgstr "Comprueba y repara la integridad del sistema Kiro"
+msgid "Check the integrity of your Kiro system"
+msgstr "Comprueba la integridad de tu sistema Kiro"
 
 #: po/desktop/kiro-audit.desktop.in:12
 msgid "kiro;audit;system;integrity;check;"
@@ -132,180 +132,366 @@ msgstr "Informe completo del sistema y del hardware (inxi)"
 msgid "inxi;system;hardware;info;information;"
 msgstr "sistema;información;inxi;system;hardware;info;information;"
 
-#: usr/local/bin/kiro-audit:166 usr/local/lib/kiro-common.sh:237
+#: usr/local/bin/kiro-audit:167 usr/local/lib/kiro-common.sh:237
 #, sh-format
 msgid "$name needs root — requesting your password..."
 msgstr "$name necesita root — solicitando tu contraseña..."
 
-#: usr/local/bin/kiro-audit:176 usr/local/lib/kiro-common.sh:244
+#: usr/local/bin/kiro-audit:177 usr/local/lib/kiro-common.sh:244
 #, sh-format
 msgid "$name needs root — re-running with sudo..."
 msgstr "$name necesita root — volviendo a ejecutar con sudo..."
 
-#: usr/local/bin/kiro-audit:350 usr/local/bin/kiro-audit:1718
+#: usr/local/bin/kiro-audit:353 usr/local/bin/kiro-audit:1769
 #: usr/local/bin/kiro-diag:227
 msgid "Kernel"
 msgstr "Kernel"
 
-#: usr/local/bin/kiro-audit:398
+#: usr/local/bin/kiro-audit:354
+msgid ""
+"The core of the system: every installed kernel needs its boot files and "
+"headers."
+msgstr ""
+"El núcleo del sistema: cada kernel instalado necesita sus archivos de "
+"arranque y sus encabezados."
+
+#: usr/local/bin/kiro-audit:402
 msgid "Microcode"
 msgstr "Microcódigo"
 
-#: usr/local/bin/kiro-audit:416
+#: usr/local/bin/kiro-audit:403
+msgid "Fixes from Intel or AMD for your processor, loaded at every start."
+msgstr ""
+"Correcciones de Intel o AMD para tu procesador, que se cargan al iniciar el "
+"equipo."
+
+#: usr/local/bin/kiro-audit:421
 msgid "mkinitcpio"
 msgstr "mkinitcpio"
 
-#: usr/local/bin/kiro-audit:455
+#: usr/local/bin/kiro-audit:422
+msgid ""
+"Builds the small system that starts your computer before the disk is opened."
+msgstr "Crea el sistema pequeño que inicia tu equipo antes de abrir el disco."
+
+#: usr/local/bin/kiro-audit:461
 msgid "Audio stack"
 msgstr "Pila de audio"
 
-#: usr/local/bin/kiro-audit:465
+#: usr/local/bin/kiro-audit:462
+msgid "PipeWire plays and records all sound."
+msgstr "PipeWire reproduce y graba todo el sonido."
+
+#: usr/local/bin/kiro-audit:472
 msgid "Calamares cleanup"
 msgstr "Limpieza de Calamares"
 
-#: usr/local/bin/kiro-audit:526
+#: usr/local/bin/kiro-audit:473
+msgid ""
+"The installer and its open doors (automatic login, no password) must be gone "
+"after the installation."
+msgstr ""
+"El instalador y sus vías de acceso sin contraseña, como el inicio de sesión "
+"automático, deben eliminarse después de la instalación."
+
+#: usr/local/bin/kiro-audit:534
 msgid "kiro_final configuration"
 msgstr "Configuración de kiro_final"
 
-#: usr/local/bin/kiro-audit:572
+#: usr/local/bin/kiro-audit:535
+msgid ""
+"Settings the installer writes at the end: safe folder permissions, editor, "
+"Bluetooth, package building."
+msgstr ""
+"Ajustes que el instalador aplica al final: permisos seguros para las "
+"carpetas, editor, Bluetooth y creación de paquetes."
+
+#: usr/local/bin/kiro-audit:581
 msgid "Pacman repositories"
 msgstr "Repositorios de pacman"
 
-#: usr/local/bin/kiro-audit:672
+#: usr/local/bin/kiro-audit:582
+msgid "Where your software comes from, and whether its signatures are checked."
+msgstr "De dónde viene tu software y si se comprueban sus firmas."
+
+#: usr/local/bin/kiro-audit:682
 msgid "Desktop environments"
 msgstr "Entornos de escritorio"
 
-#: usr/local/bin/kiro-audit:695
+#: usr/local/bin/kiro-audit:683
+msgid "The desktops you can choose on the login screen."
+msgstr "Los escritorios que puedes elegir en la pantalla de inicio de sesión."
+
+#: usr/local/bin/kiro-audit:706
 msgid "SDDM"
 msgstr "SDDM"
 
-#: usr/local/bin/kiro-audit:775
+#: usr/local/bin/kiro-audit:707
+msgid "The login screen."
+msgstr "La pantalla de inicio de sesión."
+
+#: usr/local/bin/kiro-audit:787
 msgid "Wayland desktop"
 msgstr "Escritorio Wayland"
 
-#: usr/local/bin/kiro-audit:839
+#: usr/local/bin/kiro-audit:788
+msgid "The Wayland desktop you are logged in to: bar, screen sharing and idle."
+msgstr ""
+"El escritorio Wayland en el que has iniciado sesión: barra, compartir "
+"pantalla e inactividad."
+
+#: usr/local/bin/kiro-audit:852
 msgid "User groups"
 msgstr "Grupos de usuarios"
 
-#: usr/local/bin/kiro-audit:848
+#: usr/local/bin/kiro-audit:853
+msgid ""
+"Groups give your user access to sound, video, printers, network and "
+"administration."
+msgstr ""
+"Los grupos permiten que tu usuario acceda al sonido, el vídeo, las "
+"impresoras, la red y la administración."
+
+#: usr/local/bin/kiro-audit:862
 #, sh-format
 msgid "Checking groups for user: $user"
 msgstr "Comprobando los grupos del usuario: $user"
 
-#: usr/local/bin/kiro-audit:858
+#: usr/local/bin/kiro-audit:872
 msgid "Systemd services"
 msgstr "Servicios de systemd"
 
-#: usr/local/bin/kiro-audit:922
+#: usr/local/bin/kiro-audit:873
+msgid ""
+"Background programs that start with the computer. ananicy-cpp keeps the "
+"desktop smooth under load."
+msgstr ""
+"Programas en segundo plano que se inician con el equipo. ananicy-cpp "
+"mantiene el escritorio fluido cuando hay mucha carga."
+
+#: usr/local/bin/kiro-audit:937
 msgid "Key file permissions"
 msgstr "Permisos de archivos clave"
 
-#: usr/local/bin/kiro-audit:955
+#: usr/local/bin/kiro-audit:938
+msgid "Files with passwords may only be read by the system."
+msgstr "Solo el sistema puede leer los archivos que contienen contraseñas."
+
+#: usr/local/bin/kiro-audit:971
 msgid "ISO version"
 msgstr "Versión de la ISO"
 
-#: usr/local/bin/kiro-audit:966
+#: usr/local/bin/kiro-audit:972
+msgid "The Kiro ISO this system was installed from."
+msgstr "La ISO de Kiro desde la que se instaló este sistema."
+
+#: usr/local/bin/kiro-audit:983
 msgid "NVIDIA"
 msgstr "NVIDIA"
 
-#: usr/local/bin/kiro-audit:989
+#: usr/local/bin/kiro-audit:984
+msgid "Whether the graphics driver fits your card."
+msgstr "Si el controlador gráfico es compatible con tu tarjeta."
+
+#: usr/local/bin/kiro-audit:1007
 msgid "chwd driver install"
 msgstr "Instalación de controladores chwd"
 
-#: usr/local/bin/kiro-audit:1009
+#: usr/local/bin/kiro-audit:1008
+msgid "chwd chooses the drivers for your hardware during the installation."
+msgstr "chwd elige los controladores para tu hardware durante la instalación."
+
+#: usr/local/bin/kiro-audit:1028
 msgid "Package integrity (pacman -Qk)"
 msgstr "Integridad de paquetes (pacman -Qk)"
 
-#: usr/local/bin/kiro-audit:1033
+#: usr/local/bin/kiro-audit:1029
+msgid ""
+"Looks for missing files only. Repair in the ArchLinux Tweak Tool also finds "
+"changed files."
+msgstr ""
+"Busca solo archivos que faltan. La pestaña Reparación de ArchLinux Tweak "
+"Tool también encuentra archivos modificados."
+
+#: usr/local/bin/kiro-audit:1053
 msgid "Sysctl security baseline"
 msgstr "Base de seguridad de sysctl"
 
-#: usr/local/bin/kiro-audit:1067 usr/local/bin/kiro-verify:202
+#: usr/local/bin/kiro-audit:1054
+msgid "Kernel settings that make attacks harder."
+msgstr "Ajustes del kernel que dificultan los ataques."
+
+#: usr/local/bin/kiro-audit:1088 usr/local/bin/kiro-verify:202
 msgid "ZRAM"
 msgstr "ZRAM"
 
 #: usr/local/bin/kiro-audit:1089
+msgid "Compressed swap in memory: much faster than swap on a disk."
+msgstr ""
+"Swap comprimida en la memoria: mucho más rápida que la swap en un disco."
+
+#: usr/local/bin/kiro-audit:1111
 msgid "Udev rules"
 msgstr "Reglas de udev"
 
-#: usr/local/bin/kiro-audit:1124
+#: usr/local/bin/kiro-audit:1112
+msgid ""
+"Settings per type of hardware: disks, sound, network, USB, graphics card, "
+"laptop."
+msgstr ""
+"Ajustes según el tipo de hardware: discos, sonido, red, USB, tarjeta gráfica "
+"y portátil."
+
+#: usr/local/bin/kiro-audit:1147
 msgid "Systemd drop-ins"
 msgstr "Drop-ins de systemd"
 
-#: usr/local/bin/kiro-audit:1140
+#: usr/local/bin/kiro-audit:1148
+msgid "Kiro's own settings for services, logs and crash reports."
+msgstr ""
+"Ajustes propios de Kiro para servicios, registros e informes de fallos."
+
+#: usr/local/bin/kiro-audit:1164
 msgid "Modprobe & THP tuning"
 msgstr "Modprobe y ajuste de THP"
 
-#: usr/local/bin/kiro-audit:1154
+#: usr/local/bin/kiro-audit:1165
+msgid ""
+"Settings for network cards, and for THP (Transparent Huge Pages): larger "
+"memory blocks for speed."
+msgstr ""
+"Ajustes para tarjetas de red y para THP (Transparent Huge Pages): bloques de "
+"memoria más grandes para ganar velocidad."
+
+#: usr/local/bin/kiro-audit:1179
 msgid "Hardening & tuning (2026-05-28)"
 msgstr "Refuerzo y ajustes (2026-05-28)"
 
-#: usr/local/bin/kiro-audit:1253
+#: usr/local/bin/kiro-audit:1180
+msgid ""
+"systemd-oomd closes a program before memory runs out; Intel ME access is "
+"off; Bluetooth works again after sleep."
+msgstr ""
+"systemd-oomd cierra un programa antes de que se agote la memoria; el acceso "
+"a Intel ME está desactivado; Bluetooth vuelve a funcionar tras la suspensión."
+
+#: usr/local/bin/kiro-audit:1279
 msgid "systemd-resolved configuration"
 msgstr "Configuración de systemd-resolved"
 
-#: usr/local/bin/kiro-audit:1281
+#: usr/local/bin/kiro-audit:1280
+msgid "Finds the address of a website by its name (DNS)."
+msgstr "Busca la dirección de un sitio web a partir de su nombre (DNS)."
+
+#: usr/local/bin/kiro-audit:1308
 msgid "tuned-ppd power profile"
 msgstr "Perfil de energía de tuned-ppd"
 
-#: usr/local/bin/kiro-audit:1321
+#: usr/local/bin/kiro-audit:1309
+msgid "The balance between speed and power use. Kiro starts with performance."
+msgstr ""
+"El equilibrio entre velocidad y consumo de energía. Kiro se inicia en modo "
+"de rendimiento."
+
+#: usr/local/bin/kiro-audit:1349
 msgid "Tumbler / thumbnailing"
 msgstr "Tumbler / miniaturas"
 
-#: usr/local/bin/kiro-audit:1335
+#: usr/local/bin/kiro-audit:1350
+msgid "Makes the small previews in the file manager."
+msgstr "Crea las vistas previas pequeñas en el gestor de archivos."
+
+#: usr/local/bin/kiro-audit:1364
 msgid "Fonts"
 msgstr "Fuentes"
 
-#: usr/local/bin/kiro-audit:1361
+#: usr/local/bin/kiro-audit:1365
+msgid "Every font must be found, or icons show as boxes."
+msgstr ""
+"El sistema debe encontrar todas las fuentes; si no, los iconos aparecen como "
+"cuadros."
+
+#: usr/local/bin/kiro-audit:1391
 msgid "Failed systemd units"
 msgstr "Unidades de systemd con fallos"
 
-#: usr/local/bin/kiro-audit:1379
+#: usr/local/bin/kiro-audit:1392
+msgid "Background programs that did not start."
+msgstr "Programas en segundo plano que no se iniciaron."
+
+#: usr/local/bin/kiro-audit:1410
 msgid "Boot time and updates (info)"
 msgstr "Tiempo de arranque y actualizaciones (info)"
 
-#: usr/local/bin/kiro-audit:1395 usr/local/bin/kiro-diag:252
+#: usr/local/bin/kiro-audit:1411
+msgid "For your information, nothing is judged here."
+msgstr "Solo es información, no se evalúa nada aquí."
+
+#: usr/local/bin/kiro-audit:1427 usr/local/bin/kiro-diag:252
 msgid "Bootloader"
 msgstr "Gestor de arranque"
 
-#: usr/local/bin/kiro-audit:1431
+#: usr/local/bin/kiro-audit:1428
+msgid "Starts Kiro when you turn the computer on."
+msgstr "Inicia Kiro cuando enciendes el equipo."
+
+#: usr/local/bin/kiro-audit:1464
 msgid "Btrfs snapshots"
 msgstr "Instantáneas de Btrfs"
 
-#: usr/local/bin/kiro-audit:1511
+#: usr/local/bin/kiro-audit:1465
+msgid ""
+"Copies of the system you can go back to. Only with the Btrfs file system."
+msgstr ""
+"Copias del sistema a las que puedes volver. Solo con el sistema de archivos "
+"Btrfs."
+
+#: usr/local/bin/kiro-audit:1545
 msgid "Disk format & encryption"
 msgstr "Formato de disco y cifrado"
 
-#: usr/local/bin/kiro-audit:1614
+#: usr/local/bin/kiro-audit:1546
+msgid "The file system of your disk, and whether the disk is encrypted."
+msgstr "El sistema de archivos de tu disco y si está cifrado."
+
+#: usr/local/bin/kiro-audit:1656
 msgid "Kiro Plasma theme/config"
 msgstr "Tema/configuración de Kiro Plasma"
 
-#: usr/local/bin/kiro-audit:1714
+#: usr/local/bin/kiro-audit:1657
+msgid "The look and settings Kiro gives Plasma."
+msgstr "La apariencia y los ajustes que Kiro aplica a Plasma."
+
+#: usr/local/bin/kiro-audit:1764
+msgid "This only checks your system, nothing is changed."
+msgstr "Esto solo comprueba tu sistema, no cambia nada."
+
+#: usr/local/bin/kiro-audit:1765
 msgid "Kiro ISO — Installed System Audit"
 msgstr "Kiro ISO — Auditoría del sistema instalado"
 
-#: usr/local/bin/kiro-audit:1718
+#: usr/local/bin/kiro-audit:1769
 msgid "Date"
 msgstr "Fecha"
 
-#: usr/local/bin/kiro-audit:1718
+#: usr/local/bin/kiro-audit:1769
 msgid "Host"
 msgstr "Equipo"
 
-#: usr/local/bin/kiro-audit:1718
+#: usr/local/bin/kiro-audit:1769
 msgid "Virt"
 msgstr "Virtualización"
 
-#: usr/local/bin/kiro-audit:1733
+#: usr/local/bin/kiro-audit:1784
 #, sh-format
 msgid "$vm_type (virtual machine)"
 msgstr "$vm_type (máquina virtual)"
 
-#: usr/local/bin/kiro-audit:1772
+#: usr/local/bin/kiro-audit:1823
 msgid "Audit Summary"
 msgstr "Resumen de la auditoría"
 
-#: usr/local/bin/kiro-audit:1783
+#: usr/local/bin/kiro-audit:1834
 #, sh-format
 msgid ""
 "Audit found $FAIL failure(s); $FIXED fix(es) applied — re-run to confirm"
@@ -313,22 +499,32 @@ msgstr ""
 "La auditoría encontró fallos: $FAIL; correcciones aplicadas: $FIXED — vuelve "
 "a ejecutarla para confirmar"
 
-#: usr/local/bin/kiro-audit:1785
+#: usr/local/bin/kiro-audit:1836
 #, sh-format
 msgid "Audit completed with $FAIL failure(s)"
 msgstr "Auditoría completada, fallos: $FAIL"
 
-#: usr/local/bin/kiro-audit:1789
+#: usr/local/bin/kiro-audit:1840
 #, sh-format
 msgid "Audit completed with $WARN warning(s)"
 msgstr "Auditoría completada, advertencias: $WARN"
 
-#: usr/local/bin/kiro-audit:1793
-#, sh-format
-msgid "$name — all checks passed"
-msgstr "$name — todas las comprobaciones superadas"
+#: usr/local/bin/kiro-audit:1842
+msgid "All checks passed: your system is healthy, there is nothing to do."
+msgstr ""
+"Todas las comprobaciones se han superado: tu sistema está en buen estado y "
+"no tienes que hacer nada."
 
-#: usr/local/bin/kiro-audit:1799
+#: usr/local/bin/kiro-audit:1845
+#, sh-format
+msgid ""
+"kiro-audit can repair $FIXABLE of these itself. Run this in a terminal: kiro-"
+"audit --fix"
+msgstr ""
+"kiro-audit puede reparar por sí solo $FIXABLE de estos elementos. Ejecuta "
+"esto en una terminal: kiro-audit --fix"
+
+#: usr/local/bin/kiro-audit:1851
 #, sh-format
 msgid ""
 "You are running on a virtual machine ($vm_type).\n"
@@ -383,7 +579,7 @@ msgid "Continue building $pkgbase anyway? [y/N]"
 msgstr "¿Continuar compilando $pkgbase de todos modos? [y/N]"
 
 #: usr/local/bin/kiro-aur-check:200 usr/local/bin/kiro-aur-check-notice:111
-#: usr/local/bin/kiro-calamares-log:177 usr/local/bin/kiro-chroot:965
+#: usr/local/bin/kiro-calamares-log:177 usr/local/bin/kiro-chroot:1006
 #: usr/local/bin/kiro-diag:388 usr/local/bin/kiro-enable-ssh:55
 #: usr/local/bin/kiro-fix-gpg-conf:49 usr/local/bin/kiro-fix-mirrors:49
 #: usr/local/bin/kiro-fix-pacman-conf:51 usr/local/bin/kiro-fix-pacman-keys:49
@@ -510,8 +706,8 @@ msgstr "Abre una terminal allí y escribe:"
 msgid "Unknown command? First type:"
 msgstr "¿Comando desconocido? Primero escribe:"
 
-#: usr/local/bin/kiro-chroot:171 usr/local/bin/kiro-chroot:758
-#: usr/local/bin/kiro-chroot:825 usr/local/bin/kiro-chroot:935
+#: usr/local/bin/kiro-chroot:171 usr/local/bin/kiro-chroot:798
+#: usr/local/bin/kiro-chroot:866 usr/local/bin/kiro-chroot:976
 msgid "Nothing was changed."
 msgstr "No se ha cambiado nada."
 
@@ -525,7 +721,7 @@ msgid "Which system? [1-$count]"
 msgstr "¿Qué sistema? [1-$count]"
 
 #: usr/local/bin/kiro-chroot:189 usr/local/bin/kiro-chroot:243
-#: usr/local/bin/kiro-chroot:806
+#: usr/local/bin/kiro-chroot:847
 msgid "That is not one of the numbers."
 msgstr "Ese número no está entre las opciones."
 
@@ -544,7 +740,7 @@ msgid ""
 "The EFI partition of this system could not be mounted. Nothing was changed."
 msgstr "No se pudo montar la partición EFI de este sistema. No se cambió nada."
 
-#: usr/local/bin/kiro-chroot:229 usr/local/bin/kiro-chroot:951
+#: usr/local/bin/kiro-chroot:229 usr/local/bin/kiro-chroot:992
 msgid ""
 "Repair it for me: update the system, put the kernels and the boot loader back"
 msgstr ""
@@ -559,19 +755,19 @@ msgstr ""
 "También comprueba: espacio en disco, paquetes dañados, claves de paquetes, "
 "fstab, pantalla de inicio de sesión, orden de arranque"
 
-#: usr/local/bin/kiro-chroot:231 usr/local/bin/kiro-chroot:952
+#: usr/local/bin/kiro-chroot:231 usr/local/bin/kiro-chroot:993
 msgid "Put the right NVIDIA driver back"
 msgstr "Vuelve a instalar el controlador NVIDIA adecuado"
 
-#: usr/local/bin/kiro-chroot:232 usr/local/bin/kiro-chroot:953
+#: usr/local/bin/kiro-chroot:232 usr/local/bin/kiro-chroot:994
 msgid "Put the desktop settings of Kiro back (kiro-skell)"
 msgstr "Restaurar la configuración del escritorio de Kiro (kiro-skell)"
 
-#: usr/local/bin/kiro-chroot:233 usr/local/bin/kiro-chroot:954
+#: usr/local/bin/kiro-chroot:233 usr/local/bin/kiro-chroot:995
 msgid "Take me inside, I do the repair myself"
 msgstr "Llévame dentro, yo hago la reparación"
 
-#: usr/local/bin/kiro-chroot:234 usr/local/bin/kiro-chroot:955
+#: usr/local/bin/kiro-chroot:234 usr/local/bin/kiro-chroot:996
 msgid "Only mount it on /mnt, I do the rest"
 msgstr "Solo móntalo en /mnt, yo hago el resto"
 
@@ -614,52 +810,52 @@ msgstr "Se volvió a descargar un paquete dañado"
 msgid "The boot loader is gone. Putting it back."
 msgstr "El gestor de arranque ha desaparecido. Lo estoy restaurando."
 
-#: usr/local/bin/kiro-chroot:439
+#: usr/local/bin/kiro-chroot:446
 msgid "MISSING"
 msgstr "AUSENTE"
 
-#: usr/local/bin/kiro-chroot:443
+#: usr/local/bin/kiro-chroot:450
 msgid "Summary"
 msgstr "Resumen"
 
-#: usr/local/bin/kiro-chroot:444
+#: usr/local/bin/kiro-chroot:451
 msgid "System:"
 msgstr "Sistema:"
 
-#: usr/local/bin/kiro-chroot:447 usr/local/bin/kiro-chroot:450
-#: usr/local/bin/kiro-chroot:452
+#: usr/local/bin/kiro-chroot:454 usr/local/bin/kiro-chroot:457
+#: usr/local/bin/kiro-chroot:459
 msgid "Boot loader:"
 msgstr "Gestor de arranque:"
 
-#: usr/local/bin/kiro-chroot:450 usr/local/bin/kiro-chroot:466
+#: usr/local/bin/kiro-chroot:457 usr/local/bin/kiro-chroot:473
 msgid "put back"
 msgstr "restaurado"
 
-#: usr/local/bin/kiro-chroot:452 usr/local/bin/kiro-chroot:458
+#: usr/local/bin/kiro-chroot:459 usr/local/bin/kiro-chroot:465
 msgid "in place"
 msgstr "instalado"
 
-#: usr/local/bin/kiro-chroot:458 usr/local/bin/kiro-chroot:460
+#: usr/local/bin/kiro-chroot:465 usr/local/bin/kiro-chroot:467
 msgid "Kernel:"
 msgstr "Kernel:"
 
-#: usr/local/bin/kiro-chroot:466 usr/local/bin/kiro-chroot:468
+#: usr/local/bin/kiro-chroot:473 usr/local/bin/kiro-chroot:475
 msgid "Driver:"
 msgstr "Controlador:"
 
-#: usr/local/bin/kiro-chroot:473
+#: usr/local/bin/kiro-chroot:480
 msgid "Desktop settings:"
 msgstr "Configuración del escritorio:"
 
-#: usr/local/bin/kiro-chroot:474
+#: usr/local/bin/kiro-chroot:481
 msgid "Your old settings:"
 msgstr "Tus ajustes anteriores:"
 
-#: usr/local/bin/kiro-chroot:478
+#: usr/local/bin/kiro-chroot:485
 msgid "Updated packages:"
 msgstr "Paquetes actualizados:"
 
-#: usr/local/bin/kiro-chroot:499
+#: usr/local/bin/kiro-chroot:506
 msgid ""
 "Not everything is in place yet. See the messages above, or run kiro-chroot "
 "again and choose 4."
@@ -667,15 +863,15 @@ msgstr ""
 "Todavía no está todo en su sitio. Consulta los mensajes anteriores o vuelve "
 "a ejecutar kiro-chroot y elige 4."
 
-#: usr/local/bin/kiro-chroot:501
+#: usr/local/bin/kiro-chroot:508
 msgid "Not everything is in place yet. Run kiro-chroot again and choose 1."
 msgstr "Todavía no está todo listo. Vuelve a ejecutar kiro-chroot y elige 1."
 
-#: usr/local/bin/kiro-chroot:507
+#: usr/local/bin/kiro-chroot:514
 msgid "Done. Take out the USB stick and restart."
 msgstr "Listo. Retira el USB y reinicia."
 
-#: usr/local/bin/kiro-chroot:508
+#: usr/local/bin/kiro-chroot:515
 msgid ""
 "Does it still not start? Then something else is wrong. Run kiro-chroot again "
 "and choose 4."
@@ -683,7 +879,7 @@ msgstr ""
 "¿Sigue sin arrancar? Entonces hay otro problema. Ejecuta kiro-chroot de "
 "nuevo y elige 4."
 
-#: usr/local/bin/kiro-chroot:513
+#: usr/local/bin/kiro-chroot:520
 msgid ""
 "The repair did not finish. See the messages above, or run kiro-chroot again "
 "and choose 4."
@@ -691,11 +887,11 @@ msgstr ""
 "La reparación no terminó. Revisa los mensajes anteriores o ejecuta kiro-"
 "chroot de nuevo y elige 4."
 
-#: usr/local/bin/kiro-chroot:523
+#: usr/local/bin/kiro-chroot:530
 msgid "Shall I repair it? [Y/n]"
 msgstr "¿Quieres que lo repare? [Y/n]"
 
-#: usr/local/bin/kiro-chroot:535
+#: usr/local/bin/kiro-chroot:542
 #, sh-format
 msgid ""
 "The file system on $device has errors. Copy your files to another disk "
@@ -704,7 +900,7 @@ msgstr ""
 "El sistema de archivos de $device tiene errores. Copia primero tus archivos "
 "a otro disco y luego ejecuta: e2fsck -f $device"
 
-#: usr/local/bin/kiro-chroot:538
+#: usr/local/bin/kiro-chroot:545
 #, sh-format
 msgid ""
 "The disk $disk reports that it is failing. Copy your files to another disk "
@@ -713,7 +909,7 @@ msgstr ""
 "El disco $disk indica que está fallando. Copia ahora tus archivos a otro "
 "disco."
 
-#: usr/local/bin/kiro-chroot:546
+#: usr/local/bin/kiro-chroot:553
 msgid ""
 "The btrfs file system has counted disk errors. Copy your files to another "
 "disk first, then run: btrfs scrub start -B /"
@@ -721,15 +917,15 @@ msgstr ""
 "El sistema de archivos btrfs ha registrado errores en el disco. Copia "
 "primero tus archivos a otro disco y luego ejecuta: btrfs scrub start -B /"
 
-#: usr/local/bin/kiro-chroot:564
+#: usr/local/bin/kiro-chroot:571
 msgid "/etc/fstab has a line for a partition that is not there:"
 msgstr "/etc/fstab tiene una línea para una partición que no existe:"
 
-#: usr/local/bin/kiro-chroot:575
+#: usr/local/bin/kiro-chroot:582
 msgid "Shall I switch this line off? [Y/n]"
 msgstr "¿Quieres desactivar esta línea? [Y/n]"
 
-#: usr/local/bin/kiro-chroot:605
+#: usr/local/bin/kiro-chroot:612
 #, sh-format
 msgid ""
 "The disk is almost full. Downloaded packages that are no longer needed take "
@@ -738,15 +934,15 @@ msgstr ""
 "El disco está casi lleno. Los paquetes descargados que ya no se necesitan "
 "ocupan $size."
 
-#: usr/local/bin/kiro-chroot:606 usr/local/bin/kiro-chroot:623
+#: usr/local/bin/kiro-chroot:613 usr/local/bin/kiro-chroot:630
 msgid "Shall I remove them? [Y/n]"
 msgstr "¿Quieres eliminarlos? [Y/n]"
 
-#: usr/local/bin/kiro-chroot:608
+#: usr/local/bin/kiro-chroot:615
 msgid "Emptied the pacman cache"
 msgstr "Se vació la caché de pacman"
 
-#: usr/local/bin/kiro-chroot:611
+#: usr/local/bin/kiro-chroot:618
 msgid ""
 "The disk is still almost full. Remove or move large files, or the update may "
 "not fit."
@@ -754,18 +950,18 @@ msgstr ""
 "El disco sigue casi lleno. Elimina o mueve archivos grandes o puede que no "
 "haya espacio suficiente para la actualización."
 
-#: usr/local/bin/kiro-chroot:622
+#: usr/local/bin/kiro-chroot:629
 msgid ""
 "The EFI partition is almost full. These old kernels are no longer installed:"
 msgstr ""
 "La partición EFI está casi llena. Estos kernels antiguos ya no están "
 "instalados:"
 
-#: usr/local/bin/kiro-chroot:628
+#: usr/local/bin/kiro-chroot:635
 msgid "Removed old kernels from the EFI partition"
 msgstr "Se eliminaron los kernels antiguos de la partición EFI"
 
-#: usr/local/bin/kiro-chroot:636
+#: usr/local/bin/kiro-chroot:643
 msgid ""
 "The keys that prove packages are genuine are old or missing. They are "
 "renewed first."
@@ -773,49 +969,66 @@ msgstr ""
 "Las claves que verifican la autenticidad de los paquetes están "
 "desactualizadas o faltan. Primero se renovarán."
 
-#: usr/local/bin/kiro-chroot:641
+#: usr/local/bin/kiro-chroot:648
 msgid "Renewed the package keys"
 msgstr "Se renovaron las claves de los paquetes"
 
-#: usr/local/bin/kiro-chroot:647
+#: usr/local/bin/kiro-chroot:654
 msgid "Looking for damaged packages..."
 msgstr "Buscando paquetes dañados..."
 
-#: usr/local/bin/kiro-chroot:650
+#: usr/local/bin/kiro-chroot:657
 msgid "Damaged packages:"
 msgstr "Paquetes dañados:"
 
-#: usr/local/bin/kiro-chroot:681
+#: usr/local/bin/kiro-chroot:688
 msgid "Damaged, but in no repository, so install them again yourself:"
 msgstr ""
 "Están dañados, pero no están en ningún repositorio; vuelve a instalarlos "
 "manualmente:"
 
-#: usr/local/bin/kiro-chroot:690
+#: usr/local/bin/kiro-chroot:697
 msgid "Installed damaged packages again:"
 msgstr "Se reinstalaron los paquetes dañados:"
 
-#: usr/local/bin/kiro-chroot:703
+#: usr/local/bin/kiro-chroot:710
 msgid "No login screen is switched on, so only text appears after the start."
 msgstr ""
 "No hay ninguna pantalla de inicio de sesión activada, así que después del "
 "arranque solo aparece texto."
 
-#: usr/local/bin/kiro-chroot:706
+#: usr/local/bin/kiro-chroot:713
 msgid "Login screen:"
 msgstr "Pantalla de inicio de sesión:"
 
-#: usr/local/bin/kiro-chroot:722
+#: usr/local/bin/kiro-chroot:729
 msgid "Windows has put itself first, so this computer starts Windows."
 msgstr ""
 "Windows ha pasado a ser la primera opción de arranque, así que este equipo "
 "inicia Windows."
 
-#: usr/local/bin/kiro-chroot:726
+#: usr/local/bin/kiro-chroot:733
 msgid "This system starts first again, before Windows"
 msgstr "Este sistema vuelve a iniciarse primero, antes que Windows"
 
-#: usr/local/bin/kiro-chroot:745
+#: usr/local/bin/kiro-chroot:754
+msgid ""
+"Building the NVIDIA driver can take several minutes for each kernel. It is "
+"not stuck: let it finish."
+msgstr ""
+"La compilación del controlador de NVIDIA puede tardar varios minutos para "
+"cada kernel. No está bloqueada: deja que termine."
+
+#: usr/local/bin/kiro-chroot:765
+msgid ""
+"This computer has an NVIDIA card, but NVIDIA's own driver is not installed. "
+"Do you want it? Run kiro-chroot again and choose 2."
+msgstr ""
+"Este equipo tiene una tarjeta NVIDIA, pero no está instalado el controlador "
+"oficial de NVIDIA. ¿Quieres instalarlo? Vuelve a ejecutar kiro-chroot y "
+"elige 2."
+
+#: usr/local/bin/kiro-chroot:785
 msgid ""
 "That system has no kiro-hwd to choose the driver with. Run kiro-chroot again "
 "and choose 4."
@@ -823,7 +1036,7 @@ msgstr ""
 "Ese sistema no tiene kiro-hwd para elegir el controlador. Ejecuta kiro-"
 "chroot de nuevo y elige 4."
 
-#: usr/local/bin/kiro-chroot:752
+#: usr/local/bin/kiro-chroot:792
 msgid ""
 "There is no separate driver to install for this computer. The drivers for "
 "AMD, Intel and older NVIDIA cards come with the update: run kiro-chroot "
@@ -834,31 +1047,31 @@ msgstr ""
 "actualización: ejecuta kiro-chroot de nuevo y elige 1."
 
 #. Translators: keep [y/N] as it is, only y and n are accepted.
-#: usr/local/bin/kiro-chroot:757
+#: usr/local/bin/kiro-chroot:797
 msgid "Update the system and install this driver? [y/N]"
 msgstr "¿Quieres actualizar el sistema e instalar este controlador? [y/N]"
 
-#: usr/local/bin/kiro-chroot:774
+#: usr/local/bin/kiro-chroot:815
 msgid "INSIDE YOUR INSTALLED SYSTEM"
 msgstr "DENTRO DEL SISTEMA INSTALADO"
 
-#: usr/local/bin/kiro-chroot:797 usr/local/bin/kiro-chroot:814
+#: usr/local/bin/kiro-chroot:838 usr/local/bin/kiro-chroot:855
 msgid "That system has no user with a home folder."
 msgstr "Ese sistema no tiene ningún usuario con una carpeta personal."
 
-#: usr/local/bin/kiro-chroot:805
+#: usr/local/bin/kiro-chroot:846
 #, sh-format
 msgid "For which user? [1-$count]"
 msgstr "¿Para qué usuario? [1-$count]"
 
-#: usr/local/bin/kiro-chroot:816
+#: usr/local/bin/kiro-chroot:857
 #, sh-format
 msgid "This puts the default desktop settings of Kiro back for $USER_NAME."
 msgstr ""
 "Esto restaura la configuración predeterminada del escritorio de Kiro para "
 "$USER_NAME."
 
-#: usr/local/bin/kiro-chroot:818
+#: usr/local/bin/kiro-chroot:859
 #, sh-format
 msgid ""
 "It copies the default settings of Kiro from /etc/skel to $home. They replace "
@@ -868,7 +1081,7 @@ msgstr ""
 "Reemplaza la configuración que tenga el mismo nombre: panel, atajos de "
 "teclado, tema y terminal."
 
-#: usr/local/bin/kiro-chroot:819
+#: usr/local/bin/kiro-chroot:860
 #, sh-format
 msgid ""
 "Backup first: everything it replaces is copied to a new folder in $home. Its "
@@ -878,44 +1091,44 @@ msgstr ""
 "una carpeta nueva en $home. Su nombre empieza por .config-backup- y termina "
 "con la fecha y la hora."
 
-#: usr/local/bin/kiro-chroot:820
+#: usr/local/bin/kiro-chroot:861
 msgid "Your documents, pictures and other files are not touched."
 msgstr "Tus documentos, imágenes y otros archivos no se modifican."
 
-#: usr/local/bin/kiro-chroot:821
+#: usr/local/bin/kiro-chroot:862
 msgid "Do you miss a setting afterwards? Copy it back from that folder."
 msgstr ""
 "¿Te falta alguna configuración después? Cópiala de nuevo desde esa carpeta."
 
 #. Translators: keep [y/N] as it is, only y and n are accepted.
-#: usr/local/bin/kiro-chroot:824
+#: usr/local/bin/kiro-chroot:865
 msgid "Go ahead? [y/N]"
 msgstr "¿Continuar? [y/N]"
 
-#: usr/local/bin/kiro-chroot:841
+#: usr/local/bin/kiro-chroot:882
 msgid "Put the boot loader back first:"
 msgstr "Primero, reinstala el gestor de arranque:"
 
-#: usr/local/bin/kiro-chroot:842
+#: usr/local/bin/kiro-chroot:883
 msgid "Update it and put the kernels back:"
 msgstr "Actualízalo y vuelve a instalar los kernels:"
 
-#: usr/local/bin/kiro-chroot:844
+#: usr/local/bin/kiro-chroot:885
 msgid "Put the right NVIDIA driver back, then also run the line above:"
 msgstr ""
 "Vuelve a instalar el controlador NVIDIA adecuado y ejecuta también la línea "
 "anterior:"
 
-#: usr/local/bin/kiro-chroot:847
+#: usr/local/bin/kiro-chroot:888
 msgid "Put the boot loader back:"
 msgstr "Reinstala el gestor de arranque:"
 
 #. Translators: the same address with your language in it: https://kiroproject.be/nl/wiki/arch-chroot.html
-#: usr/local/bin/kiro-chroot:868
+#: usr/local/bin/kiro-chroot:909
 msgid "https://kiroproject.be/wiki/arch-chroot.html"
 msgstr "https://kiroproject.be/es/wiki/arch-chroot.html"
 
-#: usr/local/bin/kiro-chroot:889
+#: usr/local/bin/kiro-chroot:930
 msgid ""
 "You are now inside your installed system. Nothing is repaired yet: now it is "
 "your turn."
@@ -923,47 +1136,47 @@ msgstr ""
 "Ahora estás dentro de tu sistema instalado. Aún no se ha reparado nada: "
 "ahora te toca a ti."
 
-#: usr/local/bin/kiro-chroot:891 usr/local/bin/kiro-chroot:917
+#: usr/local/bin/kiro-chroot:932 usr/local/bin/kiro-chroot:958
 msgid "Repair it, for example (arrow up brings these lines):"
 msgstr "Repáralo, por ejemplo (la flecha hacia arriba recupera estas líneas):"
 
-#: usr/local/bin/kiro-chroot:893 usr/local/bin/kiro-chroot:919
+#: usr/local/bin/kiro-chroot:934 usr/local/bin/kiro-chroot:960
 msgid "Leave:"
 msgstr "Salir:"
 
-#: usr/local/bin/kiro-chroot:894 usr/local/bin/kiro-chroot:924
+#: usr/local/bin/kiro-chroot:935 usr/local/bin/kiro-chroot:965
 msgid "Restart without the USB stick."
 msgstr "Reinicia sin la memoria USB."
 
-#: usr/local/bin/kiro-chroot:896 usr/local/bin/kiro-chroot:926
+#: usr/local/bin/kiro-chroot:937 usr/local/bin/kiro-chroot:967
 msgid "More help:"
 msgstr "Más ayuda:"
 
-#: usr/local/bin/kiro-chroot:906
+#: usr/local/bin/kiro-chroot:947
 msgid "Take out the USB stick and restart."
 msgstr "Retira la memoria USB y reinicia."
 
-#: usr/local/bin/kiro-chroot:914
+#: usr/local/bin/kiro-chroot:955
 msgid ""
 "Your system is mounted on /mnt. Nothing is repaired yet: now it is your turn."
 msgstr ""
 "Tu sistema está montado en /mnt. Aún no se ha reparado nada: ahora te toca a "
 "ti."
 
-#: usr/local/bin/kiro-chroot:916
+#: usr/local/bin/kiro-chroot:957
 msgid "Step inside:"
 msgstr "Entrar:"
 
-#: usr/local/bin/kiro-chroot:920
+#: usr/local/bin/kiro-chroot:961
 msgid "Unmount it:"
 msgstr "Desmontarlo:"
 
 #. Translators: keep [Y/n] as it is, only y and n are accepted.
-#: usr/local/bin/kiro-chroot:934
+#: usr/local/bin/kiro-chroot:975
 msgid "Something is still mounted on /mnt. Shall I unmount it for you? [Y/n]"
 msgstr "Todavía hay algo montado en /mnt. ¿Quieres que lo desmonte? [Y/n]"
 
-#: usr/local/bin/kiro-chroot:937
+#: usr/local/bin/kiro-chroot:978
 msgid ""
 "It is still in use. Close the other terminals that work in it, then run kiro-"
 "chroot again."
@@ -971,22 +1184,22 @@ msgstr ""
 "Sigue en uso. Cierra las otras terminales que lo estén usando y vuelve a "
 "ejecutar kiro-chroot."
 
-#: usr/local/bin/kiro-chroot:949
+#: usr/local/bin/kiro-chroot:990
 msgid ""
 "Step into an installed system that no longer starts, from the live USB stick"
 msgstr ""
 "Entrar desde una memoria USB con un sistema live en un sistema instalado que "
 "ya no arranca"
 
-#: usr/local/bin/kiro-chroot:976
+#: usr/local/bin/kiro-chroot:1017
 msgid "Not a disk partition:"
 msgstr "No es una partición del disco:"
 
-#: usr/local/bin/kiro-chroot:984
+#: usr/local/bin/kiro-chroot:1025
 msgid "Looking for installed systems"
 msgstr "Buscando sistemas instalados"
 
-#: usr/local/bin/kiro-chroot:989 usr/local/bin/kiro-enable-ssh:52
+#: usr/local/bin/kiro-chroot:1030 usr/local/bin/kiro-enable-ssh:52
 #: usr/local/bin/kiro-fix-gpg-conf:46 usr/local/bin/kiro-fix-mirrors:46
 #: usr/local/bin/kiro-fix-pacman-conf:48 usr/local/bin/kiro-fix-pacman-keys:46
 #: usr/local/bin/kiro-get-mirrors:46 usr/local/bin/kiro-get-nemesis:48
@@ -1296,7 +1509,8 @@ msgstr "Resumen del análisis"
 msgid "paru.conf already runs another PreBuildCommand; it was left alone."
 msgstr "paru.conf ya ejecuta otro PreBuildCommand; se ha dejado como estaba."
 
-#: usr/local/bin/kiro-paru-aur-check:142 usr/local/bin/kiro-yay-aur-check:144
+#: usr/local/bin/kiro-paru-aur-check:142 usr/local/bin/kiro-windows-menu:343
+#: usr/local/bin/kiro-yay-aur-check:144
 msgid "This script must be run as root."
 msgstr "Este script debe ejecutarse como root."
 
@@ -1542,6 +1756,36 @@ msgstr ""
 msgid "Making a backup of ~/.config to ~/.config-backup-$time"
 msgstr "Haciendo copia de seguridad de ~/.config en ~/.config-backup-$time"
 
+#: usr/local/bin/kiro-unlock:39
+msgid "The lock is still there: this needs your password."
+msgstr "El bloqueo sigue ahí: necesitas tu contraseña."
+
+#: usr/local/bin/kiro-unlock:50
+#, sh-format
+msgid ""
+"An update is still running: $program. Wait until it is finished. The lock "
+"was not touched."
+msgstr ""
+"Aún hay una actualización en curso: $program. Espera a que termine. No se ha "
+"tocado el bloqueo."
+
+#: usr/local/bin/kiro-unlock:51
+#, sh-format
+msgid "The update has been running for $minutes min."
+msgstr "La actualización lleva $minutes min en curso."
+
+#: usr/local/bin/kiro-unlock:55
+msgid "pacman is not locked. You can update."
+msgstr "pacman no está bloqueado. Puedes actualizar."
+
+#: usr/local/bin/kiro-unlock:59
+msgid ""
+"The lock is gone. No update was running, so you can update again: sudo "
+"pacman -Syu"
+msgstr ""
+"El bloqueo ha desaparecido. No había ninguna actualización en curso, así que "
+"puedes volver a actualizar: sudo pacman -Syu"
+
 #: usr/local/bin/kiro-verify:106
 msgid "Config File Presence"
 msgstr "Presencia de archivos de configuración"
@@ -1621,6 +1865,86 @@ msgstr "Comprobación 3 — nvidia-smi"
 #: usr/local/bin/kiro-which-vga:82
 msgid "No nvidia driver present"
 msgstr "No hay ningún controlador nvidia"
+
+#: usr/local/bin/kiro-windows-menu:230
+msgid "Windows now starts by itself. You can still choose Linux in the menu."
+msgstr ""
+"Windows ahora se inicia automáticamente. Aún puedes elegir Linux en el menú."
+
+#: usr/local/bin/kiro-windows-menu:232 usr/local/bin/kiro-windows-menu:248
+#: usr/local/bin/kiro-windows-menu:256
+msgid "The boot menu could not be changed."
+msgstr "No se pudo cambiar el menú de arranque."
+
+#: usr/local/bin/kiro-windows-menu:261
+msgid "Linux now starts by itself."
+msgstr "Linux ahora se inicia automáticamente."
+
+#: usr/local/bin/kiro-windows-menu:277 usr/local/bin/kiro-windows-menu:312
+msgid "Windows is in the boot menu."
+msgstr "Windows está en el menú de arranque."
+
+#: usr/local/bin/kiro-windows-menu:285
+msgid ""
+"Windows and Linux share one boot partition, so this menu always shows "
+"Windows."
+msgstr ""
+"Windows y Linux comparten una partición de arranque, así que este menú "
+"siempre muestra Windows."
+
+#: usr/local/bin/kiro-windows-menu:292
+msgid ""
+"GRUB adds Windows by itself. To leave it out, put "
+"GRUB_DISABLE_OS_PROBER=true in /etc/default/grub."
+msgstr ""
+"GRUB añade Windows automáticamente. Para excluirlo, pon "
+"GRUB_DISABLE_OS_PROBER=true en /etc/default/grub."
+
+#: usr/local/bin/kiro-windows-menu:294
+msgid ""
+"The Windows line is out of the boot menu. Run kiro-windows-menu again if you "
+"want it back."
+msgstr ""
+"La entrada de Windows ya no aparece en el menú de arranque. Vuelve a "
+"ejecutar kiro-windows-menu si quieres recuperarla."
+
+#: usr/local/bin/kiro-windows-menu:304
+msgid "There is no Windows on this computer that this menu can start."
+msgstr ""
+"No hay ninguna instalación de Windows en este equipo que este menú pueda "
+"iniciar."
+
+#: usr/local/bin/kiro-windows-menu:308
+msgid ""
+"Secure Boot is on, so this menu can't start Windows. Choose Windows in the "
+"boot menu of your computer."
+msgstr ""
+"Secure Boot está activado, así que este menú no puede iniciar Windows. Elige "
+"Windows en el menú de arranque de tu equipo."
+
+#: usr/local/bin/kiro-windows-menu:314
+msgid "Windows could not be added to the boot menu."
+msgstr "No se pudo añadir Windows al menú de arranque."
+
+#: usr/local/bin/kiro-windows-menu:322
+msgid "Put Windows in the boot menu"
+msgstr "Añade Windows al menú de arranque"
+
+#: usr/local/bin/kiro-windows-menu:323
+msgid "Let Windows start by itself"
+msgstr "Haz que Windows se inicie automáticamente"
+
+#: usr/local/bin/kiro-windows-menu:324
+msgid "Let Linux start by itself again"
+msgstr "Haz que Linux vuelva a iniciarse automáticamente"
+
+#: usr/local/bin/kiro-windows-menu:325
+msgid "Take the Windows line out of the boot menu"
+msgstr "Quita la entrada de Windows del menú de arranque"
+
+#: usr/local/bin/kiro-windows-menu:348
+msgid "No boot menu found that can show Windows."
+msgstr "No se encontró ningún menú de arranque que pueda mostrar Windows."
 
 #: usr/local/bin/kiro-xlibre-swap:54
 msgid "Current X server"
@@ -2297,3 +2621,10 @@ msgstr "Creando informe del sistema: $report_file"
 #, sh-format
 msgid "System report created: $report_file"
 msgstr "Informe del sistema creado: $report_file"
+
+#~ msgid "Check and repair Kiro system integrity"
+#~ msgstr "Comprueba y repara la integridad del sistema Kiro"
+
+#, sh-format
+#~ msgid "$name — all checks passed"
+#~ msgstr "$name — todas las comprobaciones superadas"

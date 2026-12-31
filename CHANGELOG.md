@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 2026.12.31
+
+### Synced with kiro-system-files
+
+- **What Changed:** everything production has now: `kiro-audit` explains each part in plain words, `kiro-windows-menu`, `kiro-unlock`, the newer `kiro-chroot`, the Plasma checks of the audit,
+  and USB Bluetooth adapters that stay awake.
+- **Technical Details:** a real merge of `production/main`; only this file, `README.md` and `CLAUDE.md` differ. Not built.
+- **Files Modified:** see kiro-system-files' CHANGELOG, 2026.12.27 to 2026.12.31
+
 ## 2026.12.30
 
 ### `kiro-audit` checks that all fonts are found

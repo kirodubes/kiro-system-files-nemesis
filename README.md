@@ -29,6 +29,7 @@ System-level files for the Kiro distro — kernel parameters, udev rules, system
 | `kiro-calamares-log`   | Summarise the Calamares installer log (timeline, warnings, verdict)  |
 | `kiro-diag`            | Diagnostic dump: ISO version, BIOS/UEFI, mounts, DM, kernels, NVIDIA |
 | `kiro-enable-ssh`      | Enable + start `sshd.service`                                        |
+| `kiro-chroot`          | From the live USB stick: step into an installed system and repair it |
 | `kiro-fix-gpg-conf`    | Reset `/etc/pacman.d/gnupg/` to a clean state                        |
 | `kiro-fix-mirrors`     | Repair `/etc/pacman.d/mirrorlist` from a known-good baseline         |
 | `kiro-fix-pacman-conf` | Restore Kiro's `pacman.conf` defaults                                |
@@ -47,6 +48,8 @@ System-level files for the Kiro distro — kernel parameters, udev rules, system
 | `kiro-pci-latency`     | One-shot PCI latency tweak                                           |
 | `kiro-skell`           | Fast `/etc/skel/` restore — backs up only the configs it overwrites  |
 | `kiro-skell-all`       | Full `/etc/skel/` restore — backs up the whole `~/.config` first     |
+| `kiro-unlock`          | Removes the lock of pacman, but not while an update is running (alias `unlock`) |
+| `kiro-windows-menu`    | Puts a Windows with its own boot partition in the boot menu (systemd-boot, Limine, GRUB); `--windows-first`, `--linux-first`, `--remove` |
 
 ### `usr/lib/systemd/`, `usr/share/backgrounds/`
 Bundled system-wide systemd units and Kiro wallpapers.
